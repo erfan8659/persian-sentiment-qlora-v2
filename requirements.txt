@@ -1,0 +1,10 @@
+torch
+transformers
+peft
+accelerate
+bitsandbytes
+datasets
+scikit-learn
+pandas
+matplotlib
+huggingface_hub
